@@ -1,0 +1,1 @@
+console.log("Git ve Github staj görevi tamamlandi");
