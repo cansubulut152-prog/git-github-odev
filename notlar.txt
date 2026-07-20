@@ -1,0 +1,6 @@
+Git&Github:
+working directory -> staging area->local repository
+git versiyon kontrol sistemi
+commit ve remote push uygulandı
+
+Status:Completed
